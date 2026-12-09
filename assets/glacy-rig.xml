@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glacyRig version="1">
+  <pixelRender enabled="false" pixelSize="2" pointFilter="true" />
+  <part id="head" offsetX="0" offsetY="0" scaleX="0.85" scaleY="0.85" rotation="0" visible="true" />
+  <part id="ear_left" offsetX="-8" offsetY="0" scaleX="1.41" scaleY="1.41" rotation="0" visible="true" />
+  <part id="ear_right" offsetX="8" offsetY="0" scaleX="1.39" scaleY="1.39" rotation="0" visible="true" />
+  <part id="body" offsetX="0" offsetY="0" scaleX="1" scaleY="1" rotation="0" visible="true" />
+  <part id="arm_left" offsetX="-14" offsetY="0" scaleX="1" scaleY="1" rotation="0" visible="true" />
+  <part id="arm_right" offsetX="14" offsetY="0" scaleX="1" scaleY="1" rotation="0" visible="true" />
+  <part id="legs" offsetX="0" offsetY="0" scaleX="2.01" scaleY="2.01" rotation="0" visible="true" />
+  <part id="tail" offsetX="0" offsetY="0" scaleX="1.35" scaleY="1.35" rotation="0" visible="true" />
+  <part id="blanket" offsetX="0" offsetY="-19" scaleX="1.15" scaleY="1.15" rotation="0" visible="true" />
+</glacyRig>
